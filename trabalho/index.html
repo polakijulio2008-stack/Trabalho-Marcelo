@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitrine Riachuelo - Bolsa Basquete</title>
+    <style>
+        /* Estilo do Fundo (Sugestão: Cinza muito claro padrão e-commerce) */
+        body { 
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+            background-color: #fdfdfd; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            min-height: 100vh; 
+            margin: 0; 
+            padding: 20px; 
+            color: #333;
+        }
+
+        h1 {
+            font-weight: 300;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        h1 strong {
+            font-weight: 900;
+        }
+        
+        /* Estilo do Card */
+        .card { 
+            background: #f9f7f7; 
+            border-radius: 4px; /* Bordas mais retas para um look premium */
+            width: 320px; 
+            padding: 20px; 
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            border: 1px solid #f0f0f0;
+            transition: transform 0.3s ease;
+        }
+
+        /* Efeito de zoom suave ao passar o mouse no card */
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Ajuste da Imagem */
+        .product-img {
+            width: 100%;
+            height: 300px; 
+            object-fit: contain; 
+            background-color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .title { 
+            font-weight: 700; 
+            font-size: 1.1rem; 
+            color: #000; 
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .description { 
+            font-size: 0.85rem; 
+            color: #666; 
+            margin-bottom: 20px; 
+            line-height: 1.5; 
+            padding: 0 10px;
+        }
+
+        .price { 
+            font-size: 1.8rem; 
+            color: #000; 
+            font-weight: 900; 
+            margin-bottom: 25px; 
+        }
+
+        /* Botão com o Vermelho Riachuelo */
+        .btn { 
+            display: block;
+            background: #e40511; 
+            color: #fff; 
+            text-decoration: none; 
+            padding: 15px; 
+            border-radius: 2px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #b3040d;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>PRODUTO <strong>RIACHUELO</strong></h1>
+
+    <div class="card">
+        <!-- -->
+        <div class="title">Bolsa Basquete Básica</div>
+        
+        <img src="./bolsa basquete.avif" alt="Bolsa Basquete" class="product-img">
+        
+        <p class="description">Design exclusivo inspirado no esporte, unindo estilo urbano e praticidade para o seu dia a dia.</p>
+        
+        <div class="price">R$ 79,90</div>
+        
+        <a href="#" class="btn">Comprar Agora</a>
+    </div>
+
+</body>
+</html>
